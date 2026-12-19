@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /config.php
+
+# Replace YOUR-DOMAIN.com with the live domain after hosting.
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml

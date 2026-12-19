@@ -1,0 +1,21 @@
+# Cobra Surf School — Apache URL rewriting
+Options -Indexes
+RewriteEngine On
+
+# Redirect direct .php requests to clean extensionless URLs (except internal requests).
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+RewriteRule ^ %1 [R=301,L,NE]
+
+# Internally serve matching PHP files without exposing the extension.
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+?)/?$ $1.php [L]
+
+# Keep the homepage working at the root.
+RewriteRule ^$ index.php [L]
+
+# Protect configuration and common private files.
+<FilesMatch "^(config\.php|\.env|composer\.(json|lock))$">
+  Require all denied
+</FilesMatch>
