@@ -45,3 +45,10 @@ The included Weligama-inspired surf visuals are AI-created concept images for th
 - `.htaccess` enables extensionless URLs such as `/contact` and redirects direct `.php` URLs to the clean version. This requires Apache with `mod_rewrite` enabled and `AllowOverride All`.
 - Opening hours are Monday–Sunday, 6:00 AM–6:00 PM.
 - SurfUX is credited in the footer as the website design and development company in Sri Lanka.
+
+
+## Client updates (21 December 2026)
+- Reworked the lessons page with individual, two-person and group beginner/intermediate options, surf guiding and board rental using the latest supplied prices and durations.
+- Added a complimentary fresh coconut after every surf lesson.
+- Added a note that surf tour prices may vary by selected locations and travel distance.
+- Reworked the Cafe page as Cobra Cafe, featuring a tropical juice-bar menu. The juice names and descriptions are suggested menu concepts and should be confirmed against the cafe's actual ingredients and availability before publishing.

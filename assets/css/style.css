@@ -165,7 +165,7 @@ button {
 }
 
 .main-nav a {
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
     letter-spacing: .04em;
     opacity: .72;
@@ -2527,4 +2527,574 @@ button {
     .footer-social {
         flex-wrap: wrap
     }
+}
+
+/* New lesson package and Cobra Cafe sections */
+.lesson-category {
+    margin-top: 76px
+}
+
+.lesson-category-head {
+    max-width: 650px;
+    margin-bottom: 28px
+}
+
+.lesson-category-head h2 {
+    font: 900 clamp(30px, 4vw, 46px)/1 var(--display);
+    letter-spacing: -.06em;
+    margin: 13px 0
+}
+
+.lesson-category-head>p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+    max-width: 520px
+}
+
+.lesson-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+.lesson-grid .package-card {
+    min-height: 440px
+}
+
+.lesson-grid .package-card h3 {
+    font-size: clamp(24px, 2.3vw, 31px);
+    min-height: 60px
+}
+
+.lesson-grid .price-line strong {
+    font-size: 50px
+}
+
+.tour-price-note {
+    margin: 30px 0 0
+}
+
+.cafe-hero {
+    background: linear-gradient(90deg, rgba(3, 37, 38, .9), rgba(3, 37, 38, .32)), url('assets/img/photo-12.jpg') center 48%/cover
+}
+
+.cafe-hero .pill-button {
+    position: relative;
+    z-index: 2;
+    margin-top: 16px
+}
+
+.cafe-intro img {
+    border-radius: 3px 130px 3px 3px
+}
+
+.juice-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px
+}
+
+.juice-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 58px 1fr;
+    gap: 18px;
+    align-items: start;
+    padding: 28px 24px;
+    background: #0a4949;
+    border: 1px solid #ffffff20;
+    min-height: 205px;
+    transition: transform .3s, border-color .3s
+}
+
+.juice-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--lime)
+}
+
+.juice-number {
+    font-size: 9px;
+    letter-spacing: .15em;
+    color: var(--lime);
+    font-weight: 900
+}
+
+.juice-icon {
+    grid-row: span 2;
+    font-size: 34px;
+    line-height: 1
+}
+
+.juice-card small {
+    font-size: 8px;
+    letter-spacing: .16em;
+    color: var(--teal);
+    font-weight: 900
+}
+
+.juice-card h3 {
+    font: 800 23px var(--display);
+    letter-spacing: -.04em;
+    margin: 9px 0
+}
+
+.juice-card p {
+    font-size: 11px;
+    line-height: 1.8;
+    color: #ffffffa8;
+    margin: 0
+}
+
+.juice-disclaimer {
+    font-size: 10px;
+    color: #ffffff8c;
+    line-height: 1.7;
+    margin: 24px 0 0
+}
+
+.cafe-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px
+}
+
+.cafe-bottom .body-copy {
+    margin-bottom: 0
+}
+
+.cafe-bottom .pill-button {
+    flex-shrink: 0
+}
+
+@media(max-width:1000px) {
+    .lesson-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .juice-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@media(max-width:760px) {
+    .lesson-category {
+        margin-top: 55px
+    }
+
+    .lesson-grid,
+    .juice-grid {
+        grid-template-columns: 1fr
+    }
+
+    .lesson-grid .package-card {
+        min-height: 0
+    }
+
+    .lesson-grid .package-card h3 {
+        min-height: 0
+    }
+
+    .juice-card {
+        min-height: 170px
+    }
+
+    .cafe-bottom {
+        display: block
+    }
+
+    .cafe-bottom .pill-button {
+        margin-top: 25px
+    }
+}
+
+/* Refined contact-first footer */
+.site-footer {
+    padding: 78px 8vw 24px;
+    background: #082829
+}
+
+.footer-top {
+    padding-bottom: 58px;
+    border-bottom: 1px solid rgba(255, 255, 255, .14)
+}
+
+.footer-contact-wrap {
+    padding: 55px 0 48px;
+    display: grid;
+    grid-template-columns: .7fr 1.3fr;
+    gap: 7%;
+    align-items: start
+}
+
+.footer-contact-heading .eyebrow {
+    color: var(--lime)
+}
+
+.footer-contact-heading h2 {
+    font: 900 clamp(32px, 4vw, 52px)/.98 var(--display);
+    letter-spacing: -.07em;
+    margin: 18px 0 0
+}
+
+.footer-contact-heading h2 em {
+    font-family: 'Playfair Display', serif;
+    color: var(--lime);
+    font-weight: 500
+}
+
+.footer-contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+}
+
+.footer-contact-card {
+    min-width: 0;
+    min-height: 132px;
+    padding: 21px 22px;
+    background: rgba(255, 255, 255, .055);
+    border: 1px solid rgba(255, 255, 255, .13);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 9px;
+    transition: background .25s, border-color .25s, transform .25s
+}
+
+a.footer-contact-card:hover {
+    background: rgba(255, 255, 255, .1);
+    border-color: var(--lime);
+    transform: translateY(-3px)
+}
+
+.footer-contact-card small {
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: .17em;
+    color: var(--teal)
+}
+
+.footer-contact-card strong {
+    font-size: clamp(14px, 1.5vw, 19px);
+    font-weight: 800;
+    letter-spacing: -.025em;
+    color: #fff;
+    overflow-wrap: anywhere
+}
+
+.footer-contact-card span {
+    font-size: 10px;
+    color: rgba(255, 255, 255, .55)
+}
+
+.footer-contact-card.footer-phone {
+    background: var(--lime);
+    border-color: var(--lime);
+    color: var(--ink)
+}
+
+.footer-contact-card.footer-phone small,
+.footer-contact-card.footer-phone strong,
+.footer-contact-card.footer-phone span {
+    color: var(--ink)
+}
+
+.footer-contact-card.footer-phone strong {
+    font-size: clamp(19px, 2.1vw, 27px);
+    white-space: nowrap;
+    letter-spacing: -.04em
+}
+
+.footer-bottom {
+    align-items: center;
+    padding-top: 22px;
+    font-size: 9px
+}
+
+.footer-bottom .footer-social {
+    display: flex;
+    align-items: center;
+    gap: 10px
+}
+
+.footer-social>a[aria-label] {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #ffffff55;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 16px
+}
+
+.footer-credit {
+    font-size: 9px;
+    letter-spacing: .08em;
+    color: rgba(255, 255, 255, .55)
+}
+
+.footer-credit a {
+    color: var(--lime);
+    font-weight: 900;
+    letter-spacing: .13em
+}
+
+/* Modern juice bar menu */
+.juice-grid {
+    gap: 16px
+}
+
+.juice-card {
+    grid-template-columns: 54px 1fr;
+    gap: 15px;
+    min-height: 220px;
+    padding: 27px 25px;
+    background: linear-gradient(145deg, #0d5554, #073c3d);
+    border: 1px solid rgba(255, 255, 255, .13);
+    border-radius: 3px;
+    overflow: hidden
+}
+
+.juice-card:after {
+    content: '';
+    position: absolute;
+    width: 145px;
+    height: 145px;
+    border: 1px solid rgba(212, 238, 100, .12);
+    border-radius: 50%;
+    right: -65px;
+    bottom: -75px;
+    pointer-events: none
+}
+
+.juice-number {
+    font-size: 10px;
+    color: var(--lime)
+}
+
+.juice-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: rgba(212, 238, 100, .12);
+    font-size: 27px
+}
+
+.juice-card small {
+    font-size: 8px;
+    letter-spacing: .18em;
+    color: var(--lime)
+}
+
+.juice-card h3 {
+    font-size: 22px;
+    margin: 10px 0 8px
+}
+
+.juice-card p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, .72);
+    max-width: 290px
+}
+
+.juice-disclaimer {
+    padding: 14px 18px;
+    border-left: 2px solid var(--lime);
+    background: rgba(255, 255, 255, .045);
+    font-size: 11px;
+    color: rgba(255, 255, 255, .68)
+}
+
+.tour-price-note {
+    padding: 19px 23px;
+    background: #fff4df;
+    border-left: 3px solid var(--orange);
+    color: #55412e;
+    font-size: 13px;
+    line-height: 1.8
+}
+
+.tour-price-note strong {
+    color: #25201b
+}
+
+@media(max-width:900px) {
+    .footer-contact-wrap {
+        grid-template-columns: 1fr;
+        gap: 28px
+    }
+
+    .footer-contact-heading h2 br {
+        display: none
+    }
+}
+
+@media(max-width:760px) {
+    .site-footer {
+        padding: 60px 7vw 22px
+    }
+
+    .footer-top {
+        padding-bottom: 38px
+    }
+
+    .footer-contact-wrap {
+        padding: 40px 0 35px
+    }
+
+    .footer-contact-grid {
+        grid-template-columns: 1fr
+    }
+
+    .footer-contact-card {
+        min-height: 110px
+    }
+
+    .footer-contact-card.footer-phone strong {
+        font-size: 25px
+    }
+
+    .footer-bottom {
+        display: flex;
+        align-items: flex-start;
+        gap: 17px
+    }
+
+    .footer-bottom>a:first-child {
+        width: 100%
+    }
+
+    .footer-bottom .footer-social {
+        width: auto !important;
+        order: initial !important
+    }
+
+    .footer-credit {
+        width: 100%;
+        order: 4
+    }
+
+    .juice-card {
+        min-height: 180px
+    }
+}
+
+@media(max-width:380px) {
+    .footer-contact-card.footer-phone strong {
+        font-size: 21px
+    }
+}
+
+
+/* Juice menu card alignment fix: keep descriptions full-width and readable */
+.juice-card {
+    display: block;
+    position: relative;
+    padding: 28px 25px 30px;
+    min-height: 245px;
+}
+
+.juice-card .juice-number {
+    position: absolute;
+    top: 29px;
+    left: 25px;
+}
+
+.juice-card .juice-icon {
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    grid-row: auto;
+}
+
+.juice-card>div:last-child {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin-top: 66px;
+}
+
+.juice-card>div:last-child p {
+    display: block;
+    width: 100%;
+    max-width: none;
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1.75;
+}
+
+.package-price-note {
+    margin: 20px 0 18px;
+    padding: 13px 14px;
+    background: rgba(212, 238, 100, .09);
+    border-left: 2px solid var(--lime);
+    color: rgba(255, 255, 255, .82);
+    font-size: 10px;
+    line-height: 1.65;
+}
+
+.package-price-note strong {
+    color: var(--lime);
+    display: block;
+    margin-bottom: 3px;
+    font-size: 10px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+@media(max-width:760px) {
+    .juice-card {
+        min-height: 220px;
+        padding: 25px 22px 27px
+    }
+
+    .juice-card .juice-number {
+        top: 26px;
+        left: 22px
+    }
+
+    .juice-card .juice-icon {
+        top: 16px;
+        right: 20px
+    }
+
+    .juice-card>div:last-child {
+        margin-top: 64px
+    }
+
+    .package-price-note {
+        font-size: 10px
+    }
+}
+
+/* Tour package pricing notice: improve contrast on both light and dark cards */
+.package-card:not(.featured) .package-price-note {
+    background: #f3f7dc;
+    border-left: 3px solid #9ab83d;
+    color: #263b35;
+    font-size: 11px;
+    line-height: 1.75;
+    padding: 15px 16px;
+}
+
+.package-card:not(.featured) .package-price-note strong {
+    color: #315b37;
+    font-size: 10px;
+}
+
+.package-card.featured .package-price-note {
+    background: rgba(212, 238, 100, .12);
+    border-left: 3px solid var(--lime);
+    color: rgba(255, 255, 255, .94);
+    font-size: 11px;
+    line-height: 1.75;
+    padding: 15px 16px;
+}
+
+.package-card.featured .package-price-note strong {
+    color: var(--lime);
+    font-size: 10px;
 }
